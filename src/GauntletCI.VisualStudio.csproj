@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <AssemblyName>GauntletCI.VisualStudio</AssemblyName>
+    <RootNamespace>GauntletCI.VisualStudio</RootNamespace>
+    <GeneratePkgDefFile>true</GeneratePkgDefFile>
+    <UseCodebase>true</UseCodebase>
+    <Nullable>enable</Nullable>
+    <LangVersion>10</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- VS SDK community wrapper: provides all VS interfaces without requiring VS installed -->
+    <PackageReference Include="Microsoft.VisualStudio.SDK" Version="17.6.36389.154" PrivateAssets="none" />
+    <PackageReference Include="Microsoft.VSSDK.BuildTools" Version="17.6.2198" PrivateAssets="none" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+</Project>
